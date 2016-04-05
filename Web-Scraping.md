@@ -5,4 +5,4 @@ Details on sources
 
 Copyright Notice: The information available within this website may be re-disseminated or reproduced, provided that the HAD, as the source of information, is acknowledged and that the re-dissemination or reproduction is for non-commercial use.
 
-Code: 
+Code: [Python Script](https://github.com/plagiarisedwords/Hong-Kong-Location-Data/blob/master/HAD%20Selenium%20scrape.py)
