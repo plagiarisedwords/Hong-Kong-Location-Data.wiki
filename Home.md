@@ -18,5 +18,8 @@ Addressing this problem will require a number of different components.
 
 * Indexing - implementing search indexing "lite" for python / pandas, developing custom tokenisation / stop words for Hong Kong address data
 
+* Geocoding - finding the geographic co-ordinates for a given address, conversion between different co-ordinate systems and reverse geocoding
+
+* Routing - finding best route from two different geographic points by foot, car or public transport
 
 
