@@ -12,7 +12,7 @@ Given its unstructured nature and limited size of Hong Kong, the problem lends i
 ###How can it be solved? (Practice)
 Addressing this problem will require a number of different components.
 
-* [Web Scraping](asdf) - screen scraping code, finding good data sources, review of copyright / terms of use to ensure use is appropriate
+* [Web Scraping](https://github.com/plagiarisedwords/Hong-Kong-Location-Data/wiki/Web-Scraping) - screen scraping code, finding good data sources, review of copyright / terms of use to ensure use is appropriate
 
 * Data aggregation / cleaning - how address data and geographic data from multiple sources can be de-duplicated, structured and linked together
 
